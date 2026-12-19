@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --burgundy: #521922;
+    --burgundy-dark: #3B1017;
+    --burgundy-soft: #6E2531;
+    --cream-bg: #F7F3EE;
+    --sand-bg: #EAE0D5;
+    --card-bg: #FFFFFF;
+    --gold-accent: #C4A47C;
+    --gold-soft: #F3ECE2;
+    --espresso: #2C181B;
+    --muted-taupe: #6E5D5F;
+    --border-sand: #DFD3C6;
+}
+
+body {
+    background-color: var(--cream-bg) !important;
+    color: var(--espresso) !important;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: 0.01em;
+}
+
+/* Tipografi Judul Bergaya Editorial Mewah */
+h1, h2, h3, h4, .brand-serif {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    color: var(--burgundy);
+    letter-spacing: 0.02em;
+}
+
+/* Navbar Elegan */
+.navbar.bg-primary, .navbar-luxury {
+    background-color: var(--card-bg) !important;
+    border-bottom: 1px solid var(--border-sand);
+    padding-top: 0.85rem;
+    padding-bottom: 0.85rem;
+}
+
+.navbar-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.55rem !important;
+    font-weight: 700 !important;
+    color: var(--burgundy) !important;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.navbar .nav-link {
+    color: var(--espresso) !important;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.5rem 0.9rem !important;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--burgundy) !important;
+    border-bottom: 2px solid var(--burgundy);
+}
+
+/* Tombol-Tombol Bergaya Luxury */
+.btn-primary {
+    background-color: var(--burgundy) !important;
+    border-color: var(--burgundy) !important;
+    color: #FFFFFF !important;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--burgundy-dark) !important;
+    border-color: var(--burgundy-dark) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(82, 25, 34, 0.22);
+}
+
+.btn-outline-primary {
+    color: var(--burgundy) !important;
+    border-color: var(--burgundy) !important;
+    background-color: transparent !important;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--burgundy) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-success {
+    background-color: var(--gold-accent) !important;
+    border-color: var(--gold-accent) !important;
+    color: var(--espresso) !important;
+    font-weight: 700;
+}
+
+.btn-success:hover {
+    background-color: #B39168 !important;
+    border-color: #B39168 !important;
+}
+
+.btn-outline-light {
+    color: var(--burgundy) !important;
+    border-color: var(--burgundy) !important;
+    font-weight: 600;
+}
+
+.btn-outline-light:hover {
+    background-color: var(--burgundy) !important;
+    color: #FFFFFF !important;
+}
+
+/* Hero Section Warm Taupe */
+.hero-luxury {
+    background: linear-gradient(135deg, var(--sand-bg) 0%, #F2EAE1 100%);
+    border: 1px solid var(--border-sand);
+    border-radius: 14px;
+    padding: 2.5rem 2rem;
+    position: relative;
+}
+
+.hero-subtitle {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    color: var(--burgundy);
+    font-weight: 700;
+}
+
+/* Kartu & Panel */
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-sand) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 6px 20px rgba(44, 24, 27, 0.04) !important;
+}
+
+.card-header {
+    background-color: #FCF9F6 !important;
+    border-bottom: 1px solid var(--border-sand) !important;
+    color: var(--burgundy) !important;
+    font-weight: 700;
+    padding: 1rem 1.25rem;
+}
+
+.card-header.bg-success {
+    background-color: var(--burgundy) !important;
+    color: #FFFFFF !important;
+}
+
+/* Podium Top 3 Cards */
+.podium-card {
+    background: #FFFFFF;
+    border: 1px solid var(--border-sand);
+    border-radius: 12px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.podium-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(82, 25, 34, 0.08);
+}
+
+.podium-rank-1 {
+    border: 2px solid var(--gold-accent) !important;
+    background: linear-gradient(180deg, #FFFDF9 0%, #FBF6EE 100%);
+}
+
+/* Tabel Mewah */
+.table {
+    color: var(--espresso);
+    border-color: var(--border-sand) !important;
+}
+
+.table thead.table-dark th,
+.table thead.table-primary th {
+    background-color: var(--burgundy) !important;
+    color: #FFFFFF !important;
+    border-color: var(--burgundy-soft) !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.03em;
+}
+
+.table thead.table-secondary th {
+    background-color: var(--sand-bg) !important;
+    color: var(--espresso) !important;
+}
+
+.table-warning {
+    background-color: var(--gold-soft) !important;
+    --bs-table-bg: var(--gold-soft) !important;
+}
+
+/* Alert & Badge */
+.alert-success, .alert-info {
+    background-color: var(--gold-soft) !important;
+    border-color: var(--gold-accent) !important;
+    color: var(--espresso) !important;
+}
+
+.badge.bg-warning {
+    background-color: var(--gold-accent) !important;
+    color: var(--espresso) !important;
+}
+
+.text-primary {
+    color: var(--burgundy) !important;
+}
+
+/* Footer Burgundy Gelap seperti Referensi */
+.footer-luxury {
+    background-color: var(--burgundy-dark);
+    color: #EDE4DC;
+    padding: 2.5rem 0 1.5rem 0;
+    margin-top: 4rem;
+}
+
+.footer-luxury h5 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #FFFFFF;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
